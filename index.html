@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Course Enrollment Form</h1>
+        <p>Please fill out the form and upload your payment receipt.</p>
+
+        <form id="enrollmentForm">
+            <div class="form-group">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="full_name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phoneNumber">Phone Number:</label>
+                <input type="tel" id="phoneNumber" name="phone_number" required>
+                <small id="phoneError" class="error-message"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="courseSelection">Select a Course:</label>
+                <select id="courseSelection" name="course_selection" required>
+                    <option value="CapCut Video Editing Course">CapCut Video Editing Course</option>
+                    <option value="Adobe Premiere Pro Course">Adobe Premiere Pro Course</option>
+                    <option value="Both Courses (Bundle)">Both Courses (Bundle)</option>
+                </select>
+            </div>
+
+            <div class="form-group payment-info">
+                <h3>Payment Details</h3>
+                <p><strong>Bank Name:</strong> Commercial Bank of Ethiopia</p>
+                <p><strong>Account Holder:</strong> Dawit Fromsa</p>
+                <p><strong>Account Number:</strong> 1000649392157</p>
+                <p class="price"><strong>Total Payment:</strong> 800 ETB</p>
+            </div>
+
+            <div class="form-group">
+                <label for="paymentReceipt">Upload Payment Receipt:</label>
+                <input type="file" id="paymentReceipt" name="payment_receipt_upload" accept="image/*" required>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit Enrollment</button>
+            <small id="formError" class="error-message"></small>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
